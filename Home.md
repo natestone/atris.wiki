@@ -10,7 +10,7 @@ Note: This wiki is currently under development. Extensive examples will be provi
 
 | link | description |
 | -- | -- |
-| installation | How to install AtRIS |
+| [installation](https://github.com/natestone/atris/wiki/Installation) | How to install AtRIS |
 | model description |   |
 | technical description |  | 
 | atmospheric physics |   |
