@@ -74,3 +74,6 @@ HOSTNAME$ make -j8                # where 8 is the number of threads to use
 HOSTNAME$ ./AtRIS FTFP_BERT_HP example -1 # start the example simulation
 ```
 
+[1)](https://web.archive.org/web/20220810013756/https://et-wiki.physik.uni-kiel.de/atris/installation#refnotes:links:1:ref1) [http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/InstallationGuide/html/index.html](https://web.archive.org/web/20220810013756/http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/InstallationGuide/html/index.html)
+[2)](https://web.archive.org/web/20220810013756/https://et-wiki.physik.uni-kiel.de/atris/installation#refnotes:links:1:ref2) [http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/InstallationGuide/html/installguide.html#geant4buildoptions](https://web.archive.org/web/20220810013756/http://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/InstallationGuide/html/installguide.html#geant4buildoptions)
+[3)](https://web.archive.org/web/20220810013756/https://et-wiki.physik.uni-kiel.de/atris/installation#refnotes:links:1:ref3) [https://anaconda.org/anaconda/python](https://web.archive.org/web/20220810013756/https://anaconda.org/anaconda/python)
