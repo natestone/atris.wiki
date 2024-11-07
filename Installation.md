@@ -2,7 +2,7 @@
 
 AtRIS has been tested under arch-linux. It should work equally well with other *nix systems. Windows functionality has not been tested.
 
-## 1.1 Building and installing Geant4
+### 1.1 Building and installing Geant4
 
 5 years ago, the compilation and installation of Geant4 was rather complicated. Mostly due to the fact that a large number of libraries was necessary. The recent geant4 versions are shipping with most of the required libraries. Here, we describe how you can deploy geant4 so that you can compile and use AtRIS. Consider:
 
@@ -43,4 +43,34 @@ HOSTNAME$ source /geant4/install/bin/geant4.sh
 * The above instructions were made using the current branch of slackware 14.2
 * On manjaro and arch, you need to install cmake and xerces-c. Both come with an AUR script for geant4 compilation. Make sure to enable **gdml** if you are using this script.
 
+### 1.2 Obtaining anaconda python 2
+
+AtRIS evaluation notebooks have been tested against an anaconda python2 distribution, which can be obtained here [3)](https://web.archive.org/web/20220810013756/https://et-wiki.physik.uni-kiel.de/atris/installation#refnotes:links:1:note3). The user is free to choose whichever python2 distribution he wants, but the following packages have to be installed:
+
+* numpy
+* matplotlib
+
+**Possible problems**
+
+* **Missing module** - if a script requires a python module which is not present please install either with pip or with conda install module_name.
+* During compilation of AtRIS, if anaconda is added to PATH, it might happen that the cmake points the compilation against anaconda qt library files. This can lead to build errors. A solution is to build AtRIS before adding anaconda to PATH.
+
+### 1.3 Obtaining and building AtRIS
+Steps involved:
+
+* ~~Obtain an account on gitlab.physik.uni-kiel.de~~
+* ~~Ask Sasha for access~~
+* Clone the repository:
+```
+HOSTNAME$ mkdir clonetarget       # choose your own name!
+HOSTNAME$ cd clonetarget
+HOSTNAME$ git clone https://gitlab.physik.uni-kiel.de/banjac/atris
+HOSTNAME$ cd AtRIS
+HOSTNAME$ mkdir build             # create a folder for the build. Choose your own name.
+HOSTNAME$ cd build
+HOSTNAME$ source /geant4/install/bin/geant4.sh  # tell your terminal where to find geant4 files
+HOSTNAME$ cmake ..                # configure the build with the make files from the AtRIS folder
+HOSTNAME$ make -j8                # where 8 is the number of threads to use
+HOSTNAME$ ./AtRIS FTFP_BERT_HP example -1 # start the example simulation
+```
 
